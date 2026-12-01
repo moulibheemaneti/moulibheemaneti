@@ -41,6 +41,7 @@
 | Package | Version | Weekly Downloads |
 |:--|:--:|:--:|
 | [@moulibheemaneti/commitguard](https://www.npmjs.com/package/@moulibheemaneti/commitguard) | ![version](https://img.shields.io/npm/v/@moulibheemaneti/commitguard?style=flat-square&color=CB3837&logo=npm&logoColor=white) | ![downloads](https://img.shields.io/npm/dw/@moulibheemaneti/commitguard?style=flat-square&color=CB3837&logo=npm&logoColor=white) |
+| [@moulibheemaneti/docfold](https://www.npmjs.com/package/@moulibheemaneti/docfold) | ![version](https://img.shields.io/npm/v/@moulibheemaneti/docfold?style=flat-square&color=CB3837&logo=npm&logoColor=white) | ![downloads](https://img.shields.io/npm/dw/@moulibheemaneti/docfold?style=flat-square&color=CB3837&logo=npm&logoColor=white) |
 
 ### ![pub.dev](https://img.shields.io/badge/pub.dev-0175C2?style=flat-square&logo=dart&logoColor=white)
 
